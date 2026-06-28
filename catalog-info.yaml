@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: juice-shop
+  description: Seeded component for asset inventory testing
+  annotations:
+    github.com/project-slug: TestMote/juice-shop
+  tags:
+    - npm
+    - tier-1
+spec:
+  type: service
+  lifecycle: production
+  owner: storefront
+  system: testmote-platform
